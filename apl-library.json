@@ -2,7 +2,7 @@
   "name": "llm_runtime_metrics",
   "package": "llm-runtime-metrics",
   "version": "1.0.0",
-  "title": "مكتبة llm_runtime_metrics — مكتبة llm_runtime_metrics للغة APL للغة APL",
+  "title": "مكتبة llm_runtime_metrics للغة APL",
   "description": "مكتبة llm_runtime_metrics للغة APL. كلمات عربية للغة APL تلف حزمة llm_runtime_metrics.",
   "entry": "llm_runtime_metrics_funcs.py",
   "license": "PSF-2.0",
