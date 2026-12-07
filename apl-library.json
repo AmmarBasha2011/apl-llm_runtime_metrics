@@ -1,0 +1,20 @@
+{
+  "name": "llm_runtime_metrics",
+  "package": "llm-runtime-metrics",
+  "version": "1.0.0",
+  "title": "مكتبة llm_runtime_metrics — مكتبة llm_runtime_metrics للغة APL للغة APL",
+  "description": "مكتبة llm_runtime_metrics للغة APL. كلمات عربية للغة APL تلف حزمة llm_runtime_metrics.",
+  "entry": "llm_runtime_metrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "llm-runtime-metrics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "llm_runtime_metrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-llm_runtime_metrics"
+}
