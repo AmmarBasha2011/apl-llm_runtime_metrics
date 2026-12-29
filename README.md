@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة llm_runtime_metrics للغة APL
 
 مكتبة llm_runtime_metrics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `llm_runtime_metrics`.
